@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import type { ReactNode } from "react";
 import {
   ArrowRight, Check, ChefHat, Clock3, Flame, Heart, Leaf, LockKeyhole,
   ShieldCheck, Smartphone, Star, Utensils, Zap
@@ -25,7 +26,7 @@ const benefits = [
   { icon: Zap, title: "Praticidade diária", text: "Passo a passo simples para facilitar o preparo." },
 ];
 
-function Wallet(props: React.ComponentProps<"svg">) {
+function Wallet() {
   return <span className="wallet-icon" aria-hidden="true">R$</span>;
 }
 
@@ -49,7 +50,7 @@ function ImageSlot({ label, className = "" }: { label: string; className?: strin
   return <div className={`image-slot ${className}`}><div className="slot-mark"><ChefHat size={24} /></div><span>{label}</span></div>;
 }
 
-function SectionTitle({ eyebrow, title, highlight }: { eyebrow?: string; title: string; highlight?: string }) {
+function SectionTitle({ eyebrow, title, highlight }: { eyebrow?: string; title: ReactNode; highlight?: string }) {
   return <div className="section-title">{eyebrow && <span className="eyebrow">{eyebrow}</span>}<h2>{title} {highlight && <em>{highlight}</em>}</h2><div className="title-line" /></div>;
 }
 
