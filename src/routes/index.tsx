@@ -61,23 +61,17 @@ function DisabledButton({ children, light = false }: { children: React.ReactNode
 function Index() {
   return (
     <main>
-      <div className="announcement"><span>OFERTA ESPECIAL</span> <b>Mais praticidade para a sua semana</b></div>
+      <div className="announcement"><b>Esta promoção acaba hoje</b><span>12/12/2026</span></div>
 
       <section className="hero section-wrap">
         <div className="hero-copy">
-          <div className="mini-tag"><Leaf size={14} /> COMIDA PRÁTICA, ROTINA LEVE</div>
-          <h1>Suas marmitas da semana sem complicação<span>.</span></h1>
-          <p className="hero-lead">150 receitas fitness práticas e deliciosas para você planejar, preparar e aproveitar melhor suas refeições.</p>
-          <div className="hero-points"><span><Check size={16} /> Ideias para a semana toda</span><span><Check size={16} /> Receitas fáceis de acompanhar</span><span><Check size={16} /> Acesso digital</span></div>
-          <div className="hero-price"><small>A partir de</small><strong>R$ 18,00</strong><span>Pagamento único • Material digital</span></div>
-          <DisabledButton>QUERO CONHECER O MATERIAL</DisabledButton>
-          <div className="secure-note"><LockKeyhole size={13} /> Ambiente de compra seguro</div>
-        </div>
-        <div className="hero-visual">
-          <div className="hero-blob" />
-          <ImageSlot label="Imagem principal do e-book e das marmitas" className="hero-image" />
-          <div className="floating-stamp"><strong>150</strong><span>RECEITAS<br/>COMPLETAS</span></div>
-          <div className="floating-note"><Clock3 size={17}/><span>Mais praticidade<br/><b>na sua rotina</b></span></div>
+          <h1><span>150 MARMITAS FITNESS</span> PRÁTICAS E ECONÔMICAS</h1>
+          <h2 className="hero-subtitle">Seu guia completo para preparar refeições bem saborosas sem complicação!</h2>
+          <p className="hero-lead">Mais de 150 receitas práticas para organizar sua semana, economizar tempo e comer bem.</p>
+          <img className="hero-product-image" src="/Marmitas%20Fitness_%20Sabor%20e%20Praticidade%202.webp" alt="E-book 150 Marmitas Fitness com acesso pelo celular e apresentação da chef" />
+          <div className="hero-price"><del>De R$ 97,00</del><small>POR APENAS</small><strong>R$ 18,00</strong></div>
+          <DisabledButton>QUERO AS 150 MARMITAS FITNESS</DisabledButton>
+          <div className="hero-trust"><span><Clock3 size={14}/> ACESSO IMEDIATO</span><span><LockKeyhole size={14}/> COMPRA SEGURA</span><span><ShieldCheck size={14}/> 7 DIAS DE GARANTIA</span></div>
         </div>
       </section>
 
