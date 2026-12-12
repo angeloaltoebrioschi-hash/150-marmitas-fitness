@@ -166,3 +166,38 @@ h1,h2,h3,p{margin-top:0}
  .footer-inner{justify-content:center;text-align:center}.footer-brand{justify-content:center}.footer-bottom{justify-content:center;text-align:center}
 }
 @media(max-width:380px){.hero h1{font-size:34px}.benefit-card{padding:14px 11px}.food-image{font-size:8px}.rating-panel{grid-template-columns:90px 1fr}}
+
+
+/* Hero rebuilt to follow the supplied mobile reference */
+.announcement{height:36px;background:#f26b00;color:#fff;gap:6px;font-size:12px;letter-spacing:0}
+.announcement span{background:transparent;color:#fff;padding:0;font-weight:800}
+.hero{display:flex;justify-content:center;align-items:flex-start;padding-top:20px;padding-bottom:48px;max-width:460px;gap:0}
+.hero-copy{width:100%;max-width:420px;text-align:center}
+.hero h1{font-family:Manrope,sans-serif;font-size:clamp(24px,6vw,31px);line-height:1.08;letter-spacing:-.035em;margin:0 0 13px;color:#243d2a;font-weight:900}
+.hero h1 span{background:linear-gradient(90deg,#20b85c,#e9ad13);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-subtitle{font-size:18px;line-height:1.22;font-weight:900;color:#28364a;margin:0 0 13px}
+.hero-lead{font-size:14px;line-height:1.55;color:#6d756e;max-width:390px;margin:0 auto 16px}
+.hero-product-image{display:block;width:100%;height:auto;max-height:260px;object-fit:cover;object-position:center;border-radius:0;margin:0 auto 15px}
+.hero-price{display:flex;align-items:center;gap:4px;margin:0 auto 10px}
+.hero-price del{font-size:17px;font-weight:800;color:#d94c54;margin-bottom:2px}
+.hero-price small{font-size:12px;font-weight:800;letter-spacing:.07em;color:#535b54}
+.hero-price strong{font-size:35px;color:#16b85a;font-weight:900;line-height:1.1}
+.hero .cta-button{width:100%;max-width:340px;min-height:58px;font-size:12px;background:linear-gradient(100deg,#10bd65,#f2c400);box-shadow:0 8px 20px #1e9b4a25}
+.hero-trust{display:flex;justify-content:center;align-items:center;gap:12px 16px;flex-wrap:wrap;margin:17px auto 0;color:#657269;font-size:10px;font-weight:700;letter-spacing:.025em}
+.hero-trust span{display:inline-flex;align-items:center;gap:5px}
+.hero-trust svg{color:#17a85b}
+@media(min-width:761px){
+ .hero{padding-top:30px;padding-bottom:56px;max-width:500px}
+ .hero h1{font-size:32px}
+ .hero-subtitle{font-size:19px}
+ .hero-product-image{max-height:280px}
+}
+@media(max-width:760px){
+ .section-wrap{width:min(100% - 30px,430px)}
+ .hero{padding-top:20px;padding-bottom:42px}
+ .hero h1{font-size:26px}
+ .hero-subtitle{font-size:17px}
+ .hero-product-image{max-height:none;width:100%}
+ .hero-price strong{font-size:34px}
+ .hero-trust{gap:8px 12px;font-size:9px}
+}
